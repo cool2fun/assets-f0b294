@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "game": "sort-the-court",
+  "generatedAt": "2026-07-13T06:51:26.442Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Release/WebGL.data": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 13563537,
+      "sha256": "ae1d5143ee5db5e5ad662b2dc31e133b029367f1af429481472d1360ca627ae0",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-ae1d5143ee5db5e5/part-000.bin",
+          "size": 13563537,
+          "sha256": "ae1d5143ee5db5e5ad662b2dc31e133b029367f1af429481472d1360ca627ae0"
+        }
+      ]
+    },
+    "Release/WebGL.js": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 26734764,
+      "sha256": "12105f6abe8f481afbf8070d73c9725b1530404e6084c90646f5d058f1e4ec43",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-12105f6abe8f481a/part-000.bin",
+          "size": 19922944,
+          "sha256": "7ac447633463e8511527723fcc264e615e46c67354fdb3f27a79a2084d29a7c6"
+        },
+        {
+          "path": "_unity_chunks/framework-12105f6abe8f481a/part-001.bin",
+          "size": 6811820,
+          "sha256": "ba4785811a09cf9a2c723015de4c8c82acb4882a7dddb160312e17a9385b40ac"
+        }
+      ]
+    },
+    "Release/WebGL.mem": {
+      "kind": "memory",
+      "mime": "application/octet-stream",
+      "size": 1822674,
+      "sha256": "2d1b46f75b828a76f8bb423285becaef6a2929b9bc1d839aec8dbb3122ef0628",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/memory-2d1b46f75b828a76/part-000.bin",
+          "size": 1822674,
+          "sha256": "2d1b46f75b828a76f8bb423285becaef6a2929b9bc1d839aec8dbb3122ef0628"
+        }
+      ]
+    }
+  }
+}
